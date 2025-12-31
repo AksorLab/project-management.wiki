@@ -3,7 +3,6 @@
 > **"Bridging the gap between the complexity of the Khmer script and the speed of the digital age."**
 
 
-
 ## 1. Executive Summary
 
 **AI-KIM** (Artificial Intelligence Khmer Input Method) is an open-source, cross-platform initiative designed to revolutionize how the Khmer language is written on mobile devices. By leveraging **Kotlin Multiplatform (KMP)** and advanced **Machine Learning (ML)**, AI-KIM provides a unified, intelligent typing experience on both Android and iOS.
@@ -58,6 +57,7 @@ Current keyboards are "dumb" input devices. They output exactly what is typed, r
 ## 3. The Solution: A Hybrid AI Ecosystem
 
 AI-KIM is not just a keyboard layout; it is a smart input engine. We solve the problems above by rethinking *how* input is captured and processed.
+<img width="1039" height="156" alt="image" src="https://github.com/user-attachments/assets/35655a0c-1e4e-4ea8-bf06-92dbd15ea76f" />
 
 
 ### 3.1 The Hybrid Input Architecture
@@ -166,7 +166,7 @@ We are currently in **Phase 1 (Foundation)**, but our vision extends far into th
 
 ### Phase 1: The Core (Current)
 
-* [x] Establish the Kotlin Multiplatform project structure.
+* [ ] Establish the Kotlin Multiplatform project structure.
 * [ ] Port the legacy SQLite dictionary and "Neighbor Key" logic to the shared module.
 * [ ] Build the basic Android `InputMethodService` UI.
 * [ ] Build the basic iOS `UIInputViewController` UI.
@@ -213,13 +213,3 @@ We cannot do this alone. We need the brightest minds in the Khmer developer comm
 > **"Language is the roadmap of a culture. It tells you where its people come from and where they are going."**
 > Let's ensure the Khmer language is going forward, together.
 
-
-
-### Citations
-
-*  "Modern social networking and the internet... input method is indispensable."
-*  "Based on pinyin input method... user only needs to input Latin word... system solved homonym click rate... and typos."
-*  "Kampuchea language is the most widely used language in the world [by alphabet size]... necessary to use a key on a keyboard to type a letter."
-*  "People in Kampuchea tend to use English phonetic symbols... instead of input to communicate."
-*  "Shift key, alt key... such typing effect is very low... inconvenient to remember."
-*  "Private final String row1 = 'qwertyuiop'..." (Neighbor Key Logic).
