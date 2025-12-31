@@ -6,21 +6,21 @@ To minimize code duplication and ensure identical prediction logic, we use **Kot
 
 ```mermaid
 graph TD
-    subgraph "iOS (Native)"
-        UI_iOS[UIInputViewController (Swift)]
-        Render_iOS[Custom Keyboard Layout]
+    subgraph ios ["iOS (Native)"]
+        UI_iOS["UIInputViewController (Swift)"]
+        Render_iOS["Custom Keyboard Layout"]
     end
 
-    subgraph "Android (Native)"
-        UI_And[InputMethodService (Kotlin)]
-        Render_And[Compose/XML Layout]
+    subgraph android ["Android (Native)"]
+        UI_And["InputMethodService (Kotlin)"]
+        Render_And["Compose/XML Layout"]
     end
 
-    subgraph "Shared Core (Kotlin Multiplatform)"
-        Logic[Input Logic Engine]
-        Dict[SQLite / Room DB]
-        Algo[Spelling & Grammar Algos]
-        ML[TFLite Model Wrapper]
+    subgraph shared ["Shared Core (Kotlin Multiplatform)"]
+        Logic["Input Logic Engine"]
+        Dict["SQLite / Room DB"]
+        Algo["Spelling & Grammar Algos"]
+        ML["TFLite Model Wrapper"]
     end
 
     UI_iOS --> Logic
@@ -28,7 +28,6 @@ graph TD
     Logic --> Dict
     Logic --> Algo
     Logic --> ML
-
 ```
 
 ## 2. Platform Specifics
@@ -36,13 +35,9 @@ graph TD
 ### **Android Implementation**
 
 * **Language:** Kotlin.
-* 
-**Framework:** Android IMF (`InputMethodService`).
-
-
+* **Framework:** Android IMF (`InputMethodService`).
 * **ML Engine:** TensorFlow Lite (Native).
-* 
-**Database:** Room (SQLite) with FTS4 (Full-Text Search) for fast phonetic lookups.
+* **Database:** Room (SQLite) with FTS4 (Full-Text Search) for fast phonetic lookups.
 
 
 
